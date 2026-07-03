@@ -1,7 +1,7 @@
 
 
 
-# Discovery – July 3, 2026
+# DISC-001 – July 3, 2026
 
 **Title:** Requirements Format Must Support Heavy Automation
 
@@ -29,12 +29,12 @@ We need a highly structured, machine-readable requirements format that can act a
 
 ---
 
-# Discovery – July 3, 2026
+# DISC-002 – July 3, 2026
 
-**Title:** Leverage Claude Code + Loops to accelerate Product Management tasks
+**Title:** Leverage Claude Code + Loops to scale Product Management
 
 **Finding:**
-Claude Code has powerful new capabilities (including Loops) and direct file system access. These tools can be used to significantly reduce manual effort in creating and maintaining documentation, epics, and requirements files.
+I am currently doing too many roles at once (Product, Technical Writer, Document Organizer, etc.). This causes constant context switching and very little actually gets finished. Claude Code's Loops feature and direct file system access can automate a large portion of the documentation and requirements work.
 
 **Potential Applications:**
 - Generating first drafts of Epic and Requirements documents
@@ -43,27 +43,10 @@ Claude Code has powerful new capabilities (including Loops) and direct file syst
 - Creating templates and enforcing standards
 
 **Decision:**
-We will explore using Claude Code (via our existing tool integration) as a powerful execution engine, while the Product Manager role remains responsible for direction, quality control, and final approval.
+We will build a workflow where I act as the Product Manager / Director, and Claude Code + Loops acts as the executor that creates and maintains the actual documentation files, while I maintain strategic direction, quality control, and final approval.
 
-**Next Action:**
-Research and document how to best leverage Claude Code's Loops feature within our workflow.
-
----
-
-# Discovery – July 3, 2026
-
-**Title:** Leverage Claude Code + Loops to scale Product Management
-
-**Finding:**
-I am currently doing too many roles at once (Product, Technical Writer, Document Organizer, etc.). This causes constant context switching and very little actually gets finished.
-
-**Opportunity:**
-Claude Code’s Loops feature and direct file system access can automate a large portion of the documentation and requirements work, acting as an execution engine while I maintain strategic direction and quality control.
-
-**Decision:**
-We will build a workflow where I act as the Product Manager / Director, and Claude Code + Loops acts as the executor that creates and maintains the actual documentation files.
-
-**Next Action:**
-Define the optimal division of responsibilities between me and Claude Code.
+**Next Actions:**
+1. Define the optimal division of responsibilities between me and Claude Code.
+2. Research and document how to best leverage Claude Code's Loops feature within our workflow.
 
 
